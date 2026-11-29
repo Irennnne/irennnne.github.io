@@ -101,10 +101,10 @@
             and <a href="https://longbai-cuhk.github.io">Dr. Long Bai</a>.
           </p>
           <p class="lede">
-            I work on vision foundation models and generative modeling: how to adapt large pretrained models to
-            specialised, high-stakes domains such as surgical video and image forensics, and how to build generative
-            world models that stay geometrically and temporally consistent. I have also worked on LLM post-training
-            and on diagnosing where multi-step reasoning breaks down.
+            I work on multimodal intelligence and model evaluation. My research adapts vision foundation models to
+            specialised, high-stakes domains such as surgical video, microscopy and image forensics, builds panoramic
+            data and models of 3D scenes, and diagnoses where LLM reasoning breaks down. Before my Ph.D., I worked on
+            post-training data and evaluation for SenseChat at SenseTime Research.
           </p>
 
           <ul class="links" aria-label="Contact and profiles">
@@ -132,17 +132,17 @@
             <article class="area">
               <span class="num">02</span>
               <h3>Medical &amp; surgical imaging</h3>
-              <p>Instrument segmentation and tracking, vision–language learning for endoscopy, synthetic surgical data, and microscopy image restoration.</p>
+              <p>Surgical instrument segmentation and tracking, text-guided endoscopic segmentation, surgical simulation data, and fluorescence-microscopy image restoration.</p>
             </article>
             <article class="area">
               <span class="num">03</span>
-              <h3>Generative world models</h3>
-              <p>Panoramic RGB-D data, spherical scene modeling, and closed-loop 360° scene expansion with generative priors.</p>
+              <h3>Panoramic world modeling</h3>
+              <p>Spherical scene representations, sparse panoramic RGB-D-pose data, and closed-loop 6-DoF panorama expansion.</p>
             </article>
             <article class="area">
               <span class="num">04</span>
               <h3>LLM post-training &amp; evaluation</h3>
-              <p>Data synthesis, SFT and preference learning, and diagnostic evaluation of where multi-step reasoning fails.</p>
+              <p>Verifiable reasoning and instruction-following data, SFT and preference learning, and diagnosing where multi-step math reasoning fails.</p>
             </article>
           </div>
         </div>
@@ -154,7 +154,7 @@
         <ul class="news prose">
           <li>
             <time datetime="2026-09">2026.09</time>
-            <p><a href="https://arxiv.org/abs/2609.32235"><strong>Solving Every Step Is Not Enough</strong></a> is accepted to the NeurIPS 2026 Evaluations &amp; Datasets Track.</p>
+            <p>Two papers accepted to <strong>NeurIPS 2026</strong>: <a href="https://arxiv.org/abs/2609.32235">Solving Every Step Is Not Enough</a> (oral nomination) and <a href="https://arxiv.org/abs/2605.15597">CM-EVS</a>.</p>
           </li>
           <li>
             <time datetime="2026-05">2026.05</time>
@@ -205,6 +205,7 @@
                 <div class="pub-links">
                   <a class="btn" href="https://arxiv.org/abs/2609.32235">arXiv</a>
                   <a class="btn" href="https://github.com/slark-prime/OracleLadder">Code</a>
+                  <span class="badge"><svg class="ico ico-fill" aria-hidden="true"><use href="#i-star"/></svg>Oral nomination</span>
                 </div>
               </div>
             </li>
@@ -214,10 +215,10 @@
                 <img src="assets/img/pubs/cmevs.webp" width="1200" height="570" alt="Overview of CM-EVS and the COVER viewpoint selection pipeline" loading="lazy">
               </button>
               <div>
-                <span class="venue">arXiv 2026</span>
+                <span class="venue is-pub">NeurIPS 2026</span>
                 <h3 class="pub-title"><a href="https://arxiv.org/abs/2605.15597">CM-EVS: Sparse Panoramic RGB-D-Pose Data for Complete Scene Coverage</a></h3>
                 <p class="pub-authors">Jiale Liu<sup>*</sup>, Jungang Li<sup>*</sup>, <span class="me">Jieming Yu</span><sup>*</sup>, Xinglin Yu, Zihao Dongfang, Keyu Shi, Zongjian Ding, Jiahuan Zhang, Shunwen Bai, Haoran Huang, Yurun Wang, Yanxi Wu, Ningzhe Yu, Yudong Gao, Mingjun Cheng</p>
-                <p class="pub-venue"><em>arXiv preprint</em>, 2026</p>
+                <p class="pub-venue"><em>Advances in Neural Information Processing Systems (NeurIPS)</em>, 2026</p>
                 <div class="pub-links">
                   <a class="btn" href="https://arxiv.org/abs/2605.15597">arXiv</a>
                   <a class="btn" href="https://huggingface.co/CM-EVS-Dataset">Dataset</a>
@@ -332,15 +333,15 @@
             <div>
               <h3>SenseTime Research</h3>
               <p class="role">Algorithm Research Intern, Foundation Language Model Team</p>
-              <p class="desc">Data synthesis, SFT, preference learning and evaluation for SenseChat: instruction following, ReAct and logical reasoning, and Cantonese alignment.</p>
+              <p class="desc">Logical-reasoning and instruction-following data pipelines with script-verified answers and constraints for SenseChat, supporting top-4 and top-5 module rankings in SuperCLUE-202412; Cantonese data, SFT and preference learning for SenseChat-yue.</p>
             </div>
           </li>
           <li>
             <span class="when">2022 — 2025</span>
             <div>
               <h3>Robotics, Embodied AI &amp; Navigation In Vivo Lab, CUHK</h3>
-              <p class="role">Research Assistant, with Prof. Hongliang Ren and Dr. Long Bai</p>
-              <p class="desc">Adapting SAM / SAM 2 for surgical instrument segmentation and tracking, vision–language segmentation, and Blender / Unity / SOFA surgical-scene generators for sim-to-real training.</p>
+              <p class="role">Research Assistant Intern, with Prof. Hongliang Ren and Dr. Long Bai</p>
+              <p class="desc">Text-guided endoscopic instrument segmentation, SAM / SAM 2 adaptation with LoRA and XMem++ for segmentation and tracking, and Blender / Unity / SOFA surgical simulation data for sim-to-real training.</p>
             </div>
           </li>
         </ol>
@@ -373,14 +374,13 @@
       <section class="block" id="honors">
         <h2>Honors</h2>
         <ul class="honors">
-          <li class="is-top"><span>Best Poster Award <span class="where">— ICRA 2024 C4SR+ Workshop</span></span></li>
-          <li><span>Dean’s List <span class="where">— CUHK</span></span></li>
-          <li><span>Honour at Entrance <span class="where">— CUHK</span></span></li>
-          <li><span>CUHK Admission Scholarship</span></li>
-          <li><span>New Asia College Alumni Scholarship</span></li>
-          <li><span>Mr. Arturo Y and Ms. Carmen C Scholarship</span></li>
-          <li><span>Centaline Property Scholarship</span></li>
-          <li><span>Store Friendly Admission Scholarship for Engineering Students</span></li>
+          <li class="is-top"><span>Best Poster Award <span class="where">— ICRA C4SR+ Workshop</span></span><span class="yr">2024</span></li>
+          <li><span>Dean’s List <span class="where">— CUHK</span></span><span class="yr">2023, 2024</span></li>
+          <li><span>Wong Ka Lun and Ng Sau Lan Scholarship</span><span class="yr">2023, 2024</span></li>
+          <li><span>Centaline Charity Fund Scholarship</span><span class="yr">2021 – 2025</span></li>
+          <li><span>New Asia College Alumni Association Scholarship</span><span class="yr">2022</span></li>
+          <li><span>Honour at Entrance and Admission Scholarship <span class="where">— CUHK</span></span><span class="yr">2021</span></li>
+          <li><span>Store Friendly Engineering Admission Scholarship</span><span class="yr">2021</span></li>
         </ul>
       </section>
 

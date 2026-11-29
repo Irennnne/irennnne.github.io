@@ -552,6 +552,13 @@ ul, ol { padding: 0; list-style: none; }
 .honors li.is-top::before { background: var(--award); box-shadow: 0 0 0 3px var(--award-soft); }
 .honors li.is-top { color: var(--ink); }
 .honors .where { color: var(--ink-3); }
+.honors .yr {
+  margin-left: auto;
+  padding-left: 20px;
+  font: 400 13px/1.6 var(--mono);
+  color: var(--ink-3);
+  white-space: nowrap;
+}
 
 /* ---------- Figure lightbox ---------- */
 
