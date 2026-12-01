@@ -228,6 +228,25 @@ ul, ol { padding: 0; list-style: none; }
   letter-spacing: -0.025em;
   margin: 18px 0 22px;
 }
+.hero .alt-name {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: -8px 0 24px;
+  font: italic 400 1.2rem/1.3 var(--serif);
+  color: var(--ink-2);
+}
+.hero .alt-tag {
+  font: 500 10.5px/1 var(--mono);
+  font-style: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  padding: 4px 6px 3px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  transform: translateY(-2px);
+}
 .hero h1 .aka {
   font-style: italic;
   color: var(--ink-3);
@@ -313,38 +332,6 @@ ul, ol { padding: 0; list-style: none; }
   margin-bottom: 8px;
 }
 .block-note a { color: var(--ink-2); }
-
-/* ---------- Research cards ---------- */
-
-.areas {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
-}
-.area {
-  padding: 20px 22px 22px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--surface);
-}
-.area .num {
-  font: 500 12px/1 var(--mono);
-  color: var(--accent);
-  letter-spacing: 0.04em;
-}
-.area h3 {
-  font-family: var(--serif);
-  font-size: 1.28rem;
-  font-weight: 500;
-  line-height: 1.25;
-  letter-spacing: -0.01em;
-  margin: 12px 0 6px;
-}
-.area p {
-  font-size: 14.5px;
-  line-height: 1.6;
-  color: var(--ink-2);
-}
 
 /* ---------- News ---------- */
 
@@ -664,10 +651,6 @@ ul, ol { padding: 0; list-style: none; }
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 960px) {
-  .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
 @media (max-width: 860px) {
   .hero { grid-template-columns: minmax(0, 1fr) 190px; gap: 40px; }
   .pubs > li { grid-template-columns: 240px minmax(0, 1fr); gap: 24px; }
@@ -691,8 +674,6 @@ ul, ol { padding: 0; list-style: none; }
 
   .block { padding: 38px 0 40px; }
   .block > h2 { font-size: 1.55rem; margin-bottom: 20px; }
-
-  .areas { grid-template-columns: 1fr; }
 
   .news li { grid-template-columns: 72px minmax(0, 1fr); gap: 12px; }
 
