@@ -163,10 +163,15 @@
         <div>
           <ol class="pubs">
 
-            <li>
-              <button class="pub-fig" type="button" aria-label="Enlarge figure">
-                <img src="assets/img/pubs/dinov3-iml.webp" width="1200" height="594" alt="Heatmaps comparing how frozen and adapted DINOv3 features distinguish edited regions from the background in five images" loading="lazy">
-              </button>
+            <li id="dinov3-iml">
+              <div>
+                <a class="pub-banner" href="https://github.com/Irennnne/DINOv3-IML">
+                  <img src="assets/img/pubs/dinov3-iml.svg" width="1200" height="312" alt="DINOv3-IML · ICLR 2027 — View the project on GitHub" loading="lazy">
+                </a>
+                <button class="pub-fig" type="button" aria-label="Enlarge figure">
+                  <img src="assets/img/pubs/dinov3-iml.webp" width="1200" height="594" alt="Heatmaps comparing how frozen and adapted DINOv3 features distinguish edited regions from the background in five images" loading="lazy">
+                </button>
+              </div>
               <div>
                 <span class="venue is-pub">ICLR 2027</span>
                 <h3 class="pub-title"><a href="https://openreview.net/forum?id=0t8YwHS01y">DINOv3 Beats Specialized Detectors: Revisiting Image Manipulation Localization from a Foundation Model Perspective</a></h3>
@@ -174,6 +179,7 @@
                 <p class="pub-venue"><em>International Conference on Learning Representations (ICLR)</em>, 2027</p>
                 <div class="pub-links">
                   <a class="btn" href="https://openreview.net/forum?id=0t8YwHS01y">OpenReview</a>
+                  <a class="btn" href="https://github.com/Irennnne/DINOv3-IML"><svg class="ico" width="14" height="14" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
                 </div>
               </div>
             </li>
@@ -406,7 +412,7 @@
       var lbCap = document.getElementById("lb-cap");
       document.querySelectorAll(".pub-fig").forEach(function (btn) {
         var img = btn.querySelector("img");
-        var title = btn.parentNode.querySelector(".pub-title").textContent.trim();
+        var title = btn.closest("li").querySelector(".pub-title").textContent.trim();
         btn.setAttribute("aria-label", "Enlarge figure: " + title);
         btn.addEventListener("click", function () {
           lbImg.src = img.currentSrc || img.src;

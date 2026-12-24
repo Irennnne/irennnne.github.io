@@ -353,6 +353,14 @@ ul, ol { padding: 0; list-style: none; }
 .pubs > li:first-child { padding-top: 0; }
 .pubs > li:last-child { border-bottom: 0; }
 
+.pub-banner {
+  display: block;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.pub-banner:hover { box-shadow: var(--shadow); }
+
 /* Paper figure at its own aspect ratio, on white so it reads the same in both themes */
 .pub-fig {
   display: block;
